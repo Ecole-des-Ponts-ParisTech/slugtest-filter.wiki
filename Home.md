@@ -10,6 +10,6 @@ Ducoulombier N., Carneau P., Mesnil R., Demont L., Caron JF., Roussel N. (2020) 
 
 ```
 ## Code
-Eventual contrib
+Contributions to the source code are encouraged.
 ## Open data
 Contributors are invited to share experimental data in order to increase knowledge on the slug tests and offline yield stress estimation. You may upload data on zenodo and add a link into the project.
